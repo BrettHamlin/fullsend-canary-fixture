@@ -1,0 +1,2 @@
+Canary Step 6 ci_wait readiness check
+# fullsend-canary-run: mxn7y1ed-x68sy-6
