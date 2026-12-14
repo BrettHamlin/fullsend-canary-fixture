@@ -1,0 +1,9 @@
+name: canary-step0
+on:
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: "true"
+# fullsend-canary-run: mxn7y1ed-x68sy-2
